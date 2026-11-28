@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breckan Johnston · Philosophy, Boston University</title>
+<meta name="description" content="Breckan Johnston is a philosophy and psychology student at Boston University working in metaphysics, philosophy of mind, and philosophy of language. Research, CV, and contact.">
+<meta name="author" content="Breckan Johnston">
+<link rel="canonical" href="https://breckanj.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Breckan Johnston · Philosophy">
+<meta property="og:description" content="Metaphysics, philosophy of mind, and philosophy of language. Boston University.">
+<meta property="og:url" content="https://breckanj.github.io/">
+<meta property="og:image" content="https://breckanj.github.io/headshot.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Breckan Johnston","url":"https://breckanj.github.io/","image":"https://breckanj.github.io/headshot.jpg","email":"mailto:breckan@bu.edu","jobTitle":"Undergraduate researcher in philosophy","affiliation":{"@type":"CollegeOrUniversity","name":"Boston University"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Clark University"}],"knowsAbout":["Metaphysics","Philosophy of Mind","Philosophy of Language","Philosophy of Science","Logic","Epistemology"],"sameAs":["https://philpapers.org/breckan-johnston","https://github.com/BreckanJ"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, formal, academic — an early-career philosopher's home page.
+   IDEA: a well-set journal offprint: one reading column, generous margins.
+   PICTURE: the headshot, framed simply beside the bio.
+   COLOUR and TYPE: white, ink, one ultramarine accent; Spectral for text, Inter for navigation.
+   LAYOUT: name and nav at top, four views routed on the hash, simple footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8ef);--muted:light-dark(#5c5a63,#a3a2b0);--rule:light-dark(#e3e3ea,#262838);--accent:light-dark(#1d2bd8,#9aa4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Spectral,Georgia,serif;overflow-x:clip}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(5vw,20px)}
+header{border-bottom:1px solid var(--rule)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;padding-block:36px 24px}
+.name{font-size:clamp(30px,5vw,40px);font-weight:500;line-height:1.05;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 6px;font:500 15px/1 Inter,system-ui,sans-serif}
+nav a{color:var(--muted);text-decoration:none;padding:12px 10px;border-radius:4px}
+nav a:hover{color:var(--ink)}
+nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+main.wrap{padding-top:48px;padding-bottom:72px;min-height:60vh}
+section[hidden]{display:none}
+h1{font-size:clamp(28px,4vw,36px);font-weight:500;line-height:1.1;margin:0 0 28px;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,28px);font-weight:500;line-height:1.2;color:var(--ink);margin:52px 0 8px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.tag{font:500 12px/1 Inter,system-ui,sans-serif;color:var(--accent);border:1px solid currentColor;border-radius:999px;padding:4px 8px;margin-left:8px;vertical-align:3px;white-space:nowrap}
+p{margin:0 0 1em;max-width:66ch}
+.home{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:48px;align-items:start}
+.home img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 40%;border-radius:3px;display:block}
+.home .lede{font-size:21px;line-height:1.5}
+.paper{padding:22px 0;border-bottom:1px solid var(--rule)}
+.paper:last-child,.paper:has(+h2){border-bottom:0}
+.paper h3{font-size:20px;font-weight:500;line-height:1.25;margin:0 0 6px}
+.meta{font:14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 12px}
+.cv-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;margin-bottom:18px}
+.cv-row .when{font:14px/1.9 Inter,system-ui,sans-serif;color:var(--muted);white-space:nowrap;text-align:right}
+.cv-row strong{font-weight:500}
+.cv-row .sub{grid-column:1/-1;color:var(--muted);font-size:16px}
+ul{margin:6px 0 0;padding-left:1.1em}li{margin-bottom:4px;max-width:66ch}
+.cite{margin:0 0 16px;padding-left:1.6em;text-indent:-1.6em;max-width:70ch}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 32px;margin:0}
+.contact dt{font:500 14px/1.9 Inter,system-ui,sans-serif;color:var(--muted)}
+.contact dd{margin:0;overflow-wrap:anywhere}
+button.copy{font:500 13px Inter,system-ui,sans-serif;margin-left:10px;padding:6px 10px;min-height:32px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer}
+footer{border-top:1px solid var(--rule);padding-block:24px 40px;font:14px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
+main>section{animation:fade .35s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){main>section{animation:none}}
+@media(max-width:640px){
+  body{font-size:17px}
+  .top{padding-block:24px 8px}
+  nav{margin-left:-10px}
+  .home{grid-template-columns:minmax(0,1fr);gap:28px}
+  .home img{max-width:220px}
+  .home .lede{font-size:19px}
+  .cv-row{grid-template-columns:minmax(0,1fr)}
+  .cv-row .when{text-align:left;line-height:1.4}
+  .contact dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  .contact dd{margin-bottom:14px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="name" href="#home">Breckan Johnston</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="v-home" data-view="home">
+  <div class="home">
+    <img src="headshot.jpg" alt="Portrait of Breckan Johnston" width="400" height="400">
+    <div>
+      <p class="lede">I am an undergraduate studying philosophy and psychology at Boston University, where I expect to complete my B.A. in May 2027.</p>
+      <p>My research is in metaphysics, the philosophy of mind, and the philosophy of language, with particular interest in identity, consciousness, and reference. I am interested in how mental representations fit into the natural world, how thoughts come to pick out objects, and how objects persist through time and across counterfactual situations.</p>
+      <p>My current work includes a paper on origin essentialism, written under the supervision of Professor Michaela McSweeney, a published paper on transformative experience and rational decision, and work on reference in split-brain patients. My training in psychology shapes how I approach these questions: I try to be careful about what an experimental result actually establishes before building a philosophical conclusion on it.</p>
+      <p>I serve as Senior Editor of <em>Arché</em>, Boston University's student-led philosophy journal, where I review submissions and mentor students developing their own papers. I began my undergraduate studies at Clark University.</p>
+      <p>Outside of philosophy, I play guitar, study chess, and read fiction (Thomas Pynchon especially).</p>
+    </div>
+  </div>
+</section>
+
+<section id="v-research" data-view="research" hidden>
+  <h1>Research</h1>
+  <p>My work sits at the intersection of metaphysics, philosophy of mind, and philosophy of language. You can also find my work on <a href="https://philpapers.org/breckan-johnston">PhilPapers</a>.</p>
+
+  <h2>Under review</h2>
+  <div class="paper">
+    <h3>Origin Essentialism and the Problem of Competing Candidates</h3>
+    <p class="meta">Under review at <em>Acta Analytica</em></p>
+    <p>Developing Kripke's view in <em>Naming and Necessity</em>, this paper distinguishes necessary constraints on an object's origin from sufficient conditions for preserving its identity when the originating material varies. Using a competing-candidate case, I argue that any proposed sufficient condition must stay consistent when applied jointly with another, and that an account which restricts its conditions to exclude a rival owes an explanation of why retained origin plus the absence of a rival should suffice for identity.</p>
+    <p class="meta">Supported by a Humanities, Arts, and Preprofessional Scholars Award, Boston University (2026).</p>
+  </div>
+
+  <h2>Publications</h2>
+  <div class="paper">
+    <h3>Transformative Experiences Trouble With Evidence</h3>
+    <p class="meta"><em>Aperto Animo</em>, no. 6 (2026): 24–35</p>
+    <p>A response to L. A. Paul's <em>Transformative Experience</em>. I argue that an agent can decide rationally even when she cannot fully grasp what an experience will be like or how it may change her values. Testimony, observation, and analogous lived experience give her evidence to weigh, so lacking the experience itself does not mean lacking the capacity to evaluate it.</p>
+  </div>
+
+  <h2>Presentations</h2>
+  <div class="paper">
+    <h3>Origin Essentialism and the Problem of Competing Candidates <span class="tag">Upcoming</span></h3>
+    <p class="meta">Poster presentation, AAPT-APA Teaching Hub, American Philosophical Association Eastern Division Meeting, Boston, MA, January 2027 (accepted)</p>
+  </div>
+  <div class="paper">
+    <h3>Concerning Linguistic Reference and the “Split-Brain” Experiments</h3>
+    <p class="meta">Harvard Review of Philosophy Spring Undergraduate Conference, Harvard University, April 11, 2026</p>
+    <p>Corpus callosotomy patients can select objects associated with a linguistic sign while being unable to verbally report the sign they were shown. This paper examines what that gap between behavioral performance and verbal report means for linguistic comprehension, reference, and conscious access.</p>
+  </div>
+</section>
+
+<section id="v-cv" data-view="cv" hidden>
+  <h1>Curriculum Vitae</h1>
+
+  <h2>Education</h2>
+  <div class="cv-row"><div><strong>Boston University</strong>, Boston, MA<br>B.A. in Philosophy and Psychology</div><div class="when">Expected May 2027</div><div class="sub">GPA 3.8 / 4.0 · Major GPA 4.0 / 4.0</div></div>
+  <div class="cv-row"><div><strong>Clark University</strong>, Worcester, MA<br>Undergraduate studies in Philosophy</div><div class="when">Sept 2023 – May 2025</div><div class="sub">GPA 3.83 / 4.0 · Major GPA 3.87 / 4.0</div></div>
+
+  <h2>Areas of interest</h2>
+  <p>Philosophy of Mind, Philosophy of Language, Metaphysics, Philosophy of Science, Logic, Epistemology</p>
+
+  <h2>Research experience</h2>
+  <div class="cv-row"><div><strong>Supervised Research</strong>, Boston University<br>Supervisor: Professor Michaela McSweeney</div><div class="when">May – Sept 2026</div>
+    <div class="sub">Supported by a Humanities, Arts, and Preprofessional Scholars Award ($3,500)</div>
+    <ul style="grid-column:1/-1">
+      <li>Developed a paper, “Origin Essentialism and the Problem of Competing Candidates,” examining the justification for permissible variation in originating material.</li>
+      <li>Drew a distinction between necessary constraints on origin and sufficient conditions for identity, using a competing-candidates thought experiment to test explanations of permissible variation.</li>
+    </ul>
+  </div>
+
+  <h2>Publications</h2>
+  <p class="cite">Johnston, Breckan. “Transformative Experiences Trouble With Evidence.” <em>Aperto Animo</em>, no. 6 (2026): 24–35.</p>
+
+  <h2>Manuscripts under review</h2>
+  <p class="cite">Johnston, Breckan. “Origin Essentialism and the Problem of Competing Candidates.” Under review at <em>Acta Analytica</em>.</p>
+
+  <h2>Presentations</h2>
+  <p class="cite">Johnston, Breckan. “Concerning Linguistic Reference and the ‘Split-Brain’ Experiments.” Paper presented at the Harvard Review of Philosophy Spring Undergraduate Conference, Harvard University, Cambridge, MA, April 11, 2026.</p>
+  <p class="cite">Johnston, Breckan. “Origin Essentialism and the Problem of Competing Candidates.” Poster presentation, AAPT-APA Teaching Hub, American Philosophical Association Eastern Division Meeting, Boston, MA, January 2027. (Accepted)</p>
+
+  <h2>Academic service and mentoring</h2>
+  <div class="cv-row"><div><strong>Senior Editor</strong>, <em>Arché</em>, Boston University's Student-Led Journal of Philosophy</div><div class="when">Dec 2025 – present</div>
+    <ul style="grid-column:1/-1">
+      <li>Help first- and second-year students develop the skills needed to evaluate philosophical writing.</li>
+      <li>Mentor six students in creating their own philosophical work.</li>
+    </ul>
+  </div>
+  <div class="cv-row"><div><strong>Speaker</strong>, Undergraduate Philosophy Association</div><div class="when">Sept 2025 – present</div>
+    <ul style="grid-column:1/-1"><li>Present and evaluate ideas among a group of peers.</li></ul>
+  </div>
+
+  <h2>Honors and awards</h2>
+  <div class="cv-row"><div>Humanities, Arts, and Preprofessional Scholars Award, Boston University ($3,500)</div><div class="when">2026</div></div>
+  <div class="cv-row"><div>Dean's List, every semester</div><div class="when"></div></div>
+</section>
+
+<section id="v-contact" data-view="contact" class="contact" hidden>
+  <h1>Contact</h1>
+  <p>I'm glad to hear from anyone interested in my work. Email is the best way to reach me.</p>
+  <dl>
+    <dt>Email</dt>
+    <dd><a href="mailto:breckan@bu.edu">breckan@bu.edu</a><button class="copy" type="button" data-copy="breckan@bu.edu">Copy</button></dd>
+    <dt>PhilPapers</dt>
+    <dd><a href="https://philpapers.org/breckan-johnston">philpapers.org/breckan-johnston</a></dd>
+    <dt>Department</dt>
+    <dd>Department of Philosophy<br>Boston University<br>Boston, MA</dd>
+  </dl>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Breckan Johnston</div></footer>
+
+<script>
+{
+  const views = ['home','research','cv','contact'];
+  const show = () => {
+    const v = views.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+    for (const s of document.querySelectorAll('[data-view]')) s.hidden = s.dataset.view !== v;
+    for (const a of document.querySelectorAll('nav a')) {
+      if (a.getAttribute('href') === '#' + v) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    }
+    window.scrollTo(0,0);
+  };
+  window.addEventListener('hashchange', show);
+  show();
+  for (const b of document.querySelectorAll('button.copy')) {
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
+      catch (e) { b.textContent = 'Select to copy'; }
+      setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+    });
+  }
+}
+</script>
+</body>
+</html>
